@@ -1,0 +1,16 @@
+[project]
+name = "papers-reader-backend"
+version = "0.1.0"
+description = "Backend for AI-assisted academic literature workflows."
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn>=0.30.0",
+  "langchain>=0.3.0",
+  "langgraph>=0.2.0",
+  "pydantic>=2.8.0",
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
